@@ -13,7 +13,18 @@ import { NotificationsModule } from './notifications/notifications.module';
 import { GalleryModule } from './gallery/gallery.module';
 
 @Module({
-  imports: [PrismaModule, AuthModule, UsersModule, RolesModule, PermissionsModule, PersonsModule, GotrasModule, DocumentsModule, NotificationsModule, GalleryModule],
+  imports: [
+    PrismaModule,
+    AuthModule,
+    UsersModule,
+    RolesModule,
+    PermissionsModule,
+    PersonsModule,
+    GotrasModule,
+    DocumentsModule,
+    NotificationsModule,
+    GalleryModule,
+  ],
   controllers: [AppController],
   providers: [AppService],
 })
